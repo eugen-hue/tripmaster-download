@@ -1,35 +1,36 @@
 # Tripmaster by eugen360.de
 
 GPS-Tripmaster für Rallyes, Touristik- und Oldtimer-Ausfahrten – große, gut ablesbare Ziffern auf Android-Handy oder -Tablet.
+Ein Gemeinschaftsprojekt von **AC Eschweiler** und **Oldtimerclub Stolberg**.
 
 ![Tripmaster-Cockpit](bilder/cockpit.jpg)
 
-## Herunterladen
+## Bald im Google Play Store – Tester gesucht! 🏁
 
-| | |
-|---|---|
-| 📱 **App (Android)** | **[Tripmaster.apk herunterladen](https://github.com/eugen-hue/tripmaster-download/releases/latest/download/Tripmaster.apk)** |
-| 📖 **Bedienungsanleitung** | **[Tripmaster-Anleitung.pdf](https://github.com/eugen-hue/tripmaster-download/releases/latest/download/Tripmaster-Anleitung.pdf)** |
-| 📝 **Was ist neu?** | [Alle Versionen](https://github.com/eugen-hue/tripmaster-download/releases) |
-| 🔒 **Datenschutz** | [Datenschutzerklärung](https://eugen360.de/tripmaster-datenschutz.html) |
+Tripmaster wird über **Google Play** angeboten. Zurzeit läuft der geschlossene Test: Google verlangt mindestens
+12 Tester, die die App 14 Tage installiert lassen.
 
-Die Links zeigen immer auf die **neueste Version**.
+👉 **[Jetzt Tester werden](https://eugen360.de/tripmaster.php#tester)**
 
-<img src="bilder/qr-download.png" alt="QR-Code zur Download-Seite" width="200">
+<img src="bilder/qr-tester.png" alt="QR-Code: Tester werden" width="200">
 
-*QR-Code mit der Handykamera scannen, um diese Seite auf dem Handy zu öffnen.*
+*QR-Code mit der Handykamera scannen, um dich als Tester zu melden.*
 
-## Installieren
+So geht's:
+1. Schick uns die E-Mail-Adresse, mit der du im Play Store angemeldet bist (Play Store → oben rechts aufs Profilbild tippen).
+2. Du bekommst den Test-Link, tippst **„Tester werden“** und installierst die App aus dem Play Store.
+3. App 14 Tage installiert lassen und ab und zu nutzen.
 
-1. Auf dem Handy oder Tablet **Tripmaster.apk herunterladen** und antippen.
-2. Beim ersten Mal fragt Android, ob der Browser Apps installieren darf: **Zulassen** („Installation aus unbekannten Quellen“).
-3. **Installieren** → **Öffnen**.
-4. Standort **„Genau“** und **Benachrichtigungen** erlauben.
+Kostenlos, ohne Werbung, ohne Anmeldung.
 
-**Updates:** Einfach den Link erneut öffnen und die neue Datei drüberinstallieren – deine Einstellungen bleiben erhalten.
-In der App findest du die Anleitung jederzeit unter **Menü → Bedienungsanleitung (PDF)**.
+> **Hinweis:** Hast du Tripmaster früher über einen Download-Link installiert, deinstalliere diese Version bitte vorher –
+> sonst lässt sich die App aus dem Play Store nicht installieren.
 
-Bitte vor jeder Veranstaltung in der Ausschreibung prüfen, ob GPS-Tripmaster und Tablets in deiner Klasse erlaubt sind.
+## Bedienungsanleitung
+
+📖 **[Tripmaster-Anleitung.pdf](https://github.com/eugen-hue/tripmaster-download/releases/latest/download/Tripmaster-Anleitung.pdf)** – auch direkt in der App unter **Menü → Bedienungsanleitung**.
+
+Mehr Infos und Bilder: [eugen360.de/tripmaster.php](https://eugen360.de/tripmaster.php)
 
 ## Danke an unsere Unterstützer
 
